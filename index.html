@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mise à jour — Artisan OS Pro</title>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#1c1f23;color:#f2f3f5;display:flex;min-height:100vh;align-items:center;justify-content:center}
+.c{max-width:520px;padding:32px 24px;text-align:center}
+h1{font-size:28px;margin:0 0 6px}.v{color:#f28c28;font-size:17px;margin-bottom:22px}
+a.b{display:block;background:#f28c28;color:#1c1f23;font-weight:700;font-size:20px;padding:18px;border-radius:14px;text-decoration:none}
+ol{text-align:left;color:#c9cdd2;line-height:1.6;margin-top:26px;padding-left:22px}
+p.n{white-space:pre-line;color:#c9cdd2;text-align:left}
+</style></head><body><div class="c">
+<h1>Artisan OS Pro Multiservice</h1>
+<div class="v" id="v">Dernière version</div>
+<a class="b" href="multiservice/multiservice.apk">Télécharger la mise à jour</a>
+<p class="n" id="n"></p>
+<ol>
+<li>Appuyez sur le bouton ci-dessus, depuis la tablette.</li>
+<li>Ouvrez le fichier téléchargé.</li>
+<li>Si Android le demande, autorisez l'installation, puis appuyez sur « Installer ».</li>
+<li>Vos devis, clients et réglages sont conservés. Aucun code à retaper.</li>
+</ol>
+</div>
+<script>
+fetch('multiservice/version.json?t='+Date.now()).then(r=>r.json()).then(j=>{
+document.getElementById('v').textContent='Version '+j.versionName;
+document.getElementById('n').textContent=j.notes||'';}).catch(()=>{});
+</script></body></html>

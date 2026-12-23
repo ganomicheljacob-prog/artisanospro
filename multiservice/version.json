@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apk": "https://ganomicheljacob-prog.github.io/artisanospro/multiservice/multiservice.apk",
+  "sha256": "",
+  "notes": "• Mises à jour automatiques de l'application\n• Curseurs de prix corrigés (Mesure, Couverture)\n• Création de postes et catégories personnalisées\n• Acompte et durée de validité réglables",
+  "obligatoire": false
+}
